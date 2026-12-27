@@ -1,3 +1,6 @@
+//Name:Esther Darko
+//ID: 22464450
+//question 4: Abstraction
 public class AppNotification extends Notification implements Schedulable {
 
     public AppNotification(String recipient, String message) {

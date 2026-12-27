@@ -1,3 +1,6 @@
+//Name:Esther Darko
+//ID: 22464450
+//question 4: Abstraction
 public abstract class Notification {
 
     private final String recipient;

@@ -1,3 +1,6 @@
+//Name:Esther Darko
+//ID: 22464450
+//question 2: Inheritance
 public class Vehicle {
 
     private final String registrationNumber;

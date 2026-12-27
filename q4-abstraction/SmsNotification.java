@@ -1,3 +1,6 @@
+//Name:Esther Darko
+//ID: 22464450
+//question 4: Abstraction
 public class SmsNotification extends Notification implements Schedulable {
 
     public SmsNotification(String recipient, String message) {

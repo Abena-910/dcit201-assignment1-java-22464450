@@ -1,3 +1,6 @@
+//Name:Esther Darko
+//ID: 22464450
+//question 3: Polymorphism
 public class Employee {
 
     private final String staffID;

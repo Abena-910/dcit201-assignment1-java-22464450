@@ -1,6 +1,8 @@
-public class VipBus extends IntercityBus {
 
-    private boolean hasWifi;
+//Name:Esther Darko
+//ID: 22464450
+//question 2: Inheritance
+ private boolean hasWifi;
 
     public VipBus(String reg, int capacity, double baseFare,
                   String company, boolean hasWifi) {

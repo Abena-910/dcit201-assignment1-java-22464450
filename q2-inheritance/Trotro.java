@@ -1,4 +1,6 @@
-public class Trotro extends Vehicle {
+//Name:Esther Darko
+//ID: 22464450
+//question 2: Inheritance
 
     private String route;
 

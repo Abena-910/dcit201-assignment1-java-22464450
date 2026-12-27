@@ -1,3 +1,6 @@
+//Name:Esther Darko
+//ID: 22464450
+//question 1: Encapsulation
 public class WalletTest {
 
     public static void main(String[] args) {
