@@ -161,7 +161,7 @@ SMS scheduled for 2026-12-28 10:00 AM to 0551234567
 Email scheduled for 2026-12-28 10:00 AM to student@gmail.com
 App notification scheduled for 2026-12-28 10:00 AM to tok_123456789
 
-
+### How to run
 Each question is stored in its own folder.
 
 To compile all Java files in a question folder, use:
